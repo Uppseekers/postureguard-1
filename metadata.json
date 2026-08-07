@@ -1,0 +1,6 @@
+{
+  "name": "PostureGuard AI",
+  "description": "AI-powered workstation posture monitor that tracks posture alignment via webcam and provides real-time gentle alerts, ergonomic advice, and stretch routines.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
